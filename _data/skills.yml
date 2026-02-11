@@ -1,12 +1,24 @@
 # Skills
-# Organizational leadership
-- skill: Organizational leadership
-  description: I have several years of experience leading organziations from community groups to business departments. From public speaking, to mentoring, to coordination of people and events, I can lead in any context.
+- skill: Platform & Architecture
+  description: AOSP & AAOS customization, HAL & vendor integration (Treble/Mainline), modular multi-module architecture design, dependency boundary control, ADR ownership & architecture governance, contract-first APIs & interface segregation
 
-# Communications strategy
-- skill: Communications strategy
-  description: Content and marketing strategy,
+- skill: Android Engineering
+  description: Kotlin, Java, Android SDK/Android Studio, Jetpack Compose, XML Layouts, Coroutines & Flow, MVVM / Clean Architecture, Navigation, Material 3, Room, Retrofit2 / OkHttp, Ktor client, WorkManager, Paging 3, Dagger2 / Hilt, Koin, Firebase Auth, Firebase Cloud Messaging (FCM).
 
-# Digital content development and creation
-- skill: Digital content development and creation
-  description: Copy writing, graphic design, web design, front-end web development, print design
+- skill: Embedded & Automotive
+  description: AAOS application model, Car App Library, Car UX Restrictions & driver distraction compliance, Vehicle Properties API, DHU & Automotive Emulator workflows, launcher-level integrations, companion app architecture, mobile-to-vehicle communication patterns, RS-232, USB host/accessory integration, Bluetooth LE (GATT), NFC (ISO 14443), vendor SDK bring-up, embedded stabilization on constrained hardware
+
+- skill: Performance Engineering
+  description: Perfetto & Systrace tracing, Macrobenchmark / Microbenchmark, Android Studio Profiler, Baseline Profiles & ART optimization, startup analysis (cold/warm/hot), App Startup & lazy initialization strategies, ANR root-cause analysis & crash clustering, Threading architecture & main-thread safety, LeakCanary/OOM debugging, battery profiling, long-session stability tuning, R8 / ProGuard optimization, performance budgets & regression monitoring
+
+- skill: SDK & Multimedia
+  description: Modular internal SDK architecture, public API surface design & versioning, Compose UI SDK & design system implementation, OpenGL ES rendering pipeline optimization, SurfaceView / TextureView lifecycle management, Media3 / ExoPlayer integration, adaptive streaming (HLS / DASH), MediaSession management, CameraX analysis pipelines, OpenCV processing, Tesseract OCR integration
+
+- skill: Build & Quality Governance
+  description: GitHub Actions, GitLab CI, Jenkins, Bitbucket Pipelines, multi-module Gradle pipeline optimization, artifact versioning and release branching, signed build automation, Fastlane workflows, Firebase Test Lab orchestration, static analysis (Detekt, Android Lint), code quality gates, PR review governance, dependency vulnerability scanning
+
+- skill: Security & Compliance
+  description: Play Integrity API, Android Keystore & hardware-backed key management, secure token storage and encrypted preferences, certificate pinning, secure network configuration, BiometricPrompt integration, GDPR/PII governance, consent and data retention policy implementation, PCI DSS compliance for payment device flows, permission boundary hardening
+
+- skill: Languages
+  description: English - Professional working proficiency, Ukrainian - Native, Russian - Native, Spanish - Basic conversational

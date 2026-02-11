@@ -1,16 +1,53 @@
 # Projects
-# uncomment the urls if you wish to display them, and add your own URL
 
-# jazznotes.io
-- project: jazznotes.io
-  role: Founder & Primary Developer
-  duration: 2012 &mdash; Present
-  # url: "#"
-  description: Jazz Notes is an open source node/ember app that helps you keep track of your music compositions and new ideas.
+- project: Automotive AOSP
+  role: Senior Android Engineer / Architect
+  duration: 2024 &mdash; Present
+  summary: Delivered system-level navigation and multimedia solutions through AOSP customization and platform-level integration for automotive environments.
+  highlights:
+    - Customized AOSP builds aligned with HMI and driver distraction regulations.
+    - Implemented launcher-level navigation integration in DHU and automotive head units.
+    - Designed companion mobile-to-vehicle communication architecture.
+    - Integrated multimedia components under automotive UX restrictions.
+    - Ensured long-session stability in embedded automotive hardware environments.
 
-# Springfield Community Outreach Group
-- project: Springfield Community Outreach Group
-  role: Co-Founder & Organizer
-  duration: 2007 &mdash; Present
-  # url: "#"
-  description: SCOG is a local monthly meetup in Springfield where we share opportunities to volunteer in the community and organize support for families and neighborhoods in need of assistance that the community can provide.
+- project: Automotive AAOS
+  role: Android Performance Lead
+  duration: 2023 &mdash; 2024
+  summary: Led performance engineering and architectural modernization for an automotive-grade Android application targeting Android 15.
+  highlights:
+    - Reduced startup time and runtime overhead using Baseline Profiles and Macrobenchmark.
+    - Systematically reduced ANR and crash rates through trace-driven root-cause analysis.
+    - Migrated ~80% of Java codebase to Kotlin.
+    - Fully restructured the Gradle multi-module system.
+    - Ensured compatibility across legacy devices while adding support for new Android platform versions.
+    - Designed and implemented new feature modules with backward compatibility guarantees.
+    - Led a team of 7 engineers.
+    - Contributed to security hardening and compliance alignment.
+
+- project: SDK Development
+  role: Android / Systems Architect
+  duration: 2021 &mdash; 2023
+  summary: Designed, extended, and maintained an internal navigation SDK used across mobile, tablet, and automotive (DHU/AAOS) environments.
+  highlights:
+    - Designed and evolved public API surface for external product teams integrating the SDK.
+    - Extended SDK architecture to support AAOS environments.
+    - Migrated ~90% of Java codebase to Kotlin.
+    - Integrated and maintained Native C components powering the rendering engine.
+    - Optimized OpenGL ES rendering pipeline and frame performance.
+    - Improved runtime efficiency and reduced rendering overhead.
+    - Initiated Jetpack Compose support integration.
+    - Ensured backward compatibility across multiple client integrations.
+
+- project: POS Terminals (Retail / FinTech)
+  role: Lead Android Engineer
+  duration: 2018 &mdash; 2021
+  summary: Built and stabilized Android applications deployed across 10,000+ POS devices in retail and fintech environments.
+  highlights:
+    - Integrated NFC, printers, cash handling devices, and vendor-specific hardware.
+    - Designed offline-first payment workflows for unstable network conditions.
+    - Implemented resilient synchronization and retry strategies.
+    - Ensured PCI DSS compliance within payment flows.
+    - Stabilized long-session operation on constrained embedded devices.
+
+

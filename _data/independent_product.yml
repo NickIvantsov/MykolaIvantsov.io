@@ -1,0 +1,28 @@
+# Independent Product Development
+- project: Independent Product Development - DuoLang (EdTech)
+  role: Android Architect / Founder
+  duration: 2024 &mdash; Present
+  summary: Designed and architected a modular Android EdTech application with Clean Architecture, MVI-based state management, and domain-driven design principles.
+  highlights:
+    - Multi-module Gradle architecture (core / feature separation)
+    - MVI-based state management and domain-first boundaries
+    - Backend architecture using Spring Boot and PostgreSQL
+    - API contract design and mobile-backend synchronization strategy
+    - Supabase integration (Auth, Postgres, RPC)
+    - Product architecture planning for scalable team growth (MVP -> MVI -> MVVM)
+    - Offline-first data layer with safe sync and retry mechanisms
+    - Custom Compose-based design system (reusable components, animations, themes)
+    - Analytics instrumentation and experimentation framework (Firebase)
+    - AI-assisted content generation and learning workflows (OpenAI, Anthropic, Google Gemini)
+    - LLM integration using LangChain4j
+    - Agent-based orchestration experiments using Agent Development Kit (ADK)
+    - Prompt design, tool invocation, and structured output handling
+    - Backend-side AI pipeline prototyping (Spring-based integration)
+  stack:
+    - Kotlin
+    - Compose
+    - MVI
+    - Spring
+    - Supabase
+    - PostgreSQL
+    - AI

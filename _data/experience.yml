@@ -1,19 +1,43 @@
 # Jobs
-# VP of Global Communications
-- company: Springfield International Human Rights Outreach
-  position: VP of Global Communications
-  duration: Oct, 2013 &mdash; Present
-  summary: Write about your core competencies in one or two sentences describing your position. If you held the position for a long time, it could be a longer section, including a couple bullet points	<ul class="resume-item-list"><li>A project you are proud of</li><li>Another awesome project</li><li>or a team or department you worked with</li></ul>
+- company: Intellias
+  position: Lead Android Architect & Senior Developer
+  duration: Sep 2021 &mdash; Present
+  overview: Led architecture, migration, and platform stabilization initiatives for automotive and POS Android products across distributed teams.
+  impact:
+    - Reduced cold start time by 30% via Baseline Profiles and optimized initialization strategy.
+    - Increased crash-free sessions from 98% to 99.6% and maintained ANR rate below 0.1% in production.
+    - Reduced battery drain by 20% in 8-12h continuous automotive and POS sessions.
+    - Delivered solutions deployed across 10,000+ automotive infotainment systems.
+  responsibilities:
+    - Led large-scale migration initiatives (Java to Kotlin, XML to Jetpack Compose), achieving around 90% UI migration to Compose.
+    - Designed and implemented clean multi-module architecture (20+ modules) with a reusable design system and strict dependency boundaries.
+    - Built Automotive AAOS prototypes, stabilized applications on vendor-specific hardware (OEM automotive head units).
+    - Acted as Tech Lead for 11 engineers, driving mentoring, architecture reviews, ADR ownership, and technical roadmap alignment.
+    - Defined architecture standards and coding guidelines across teams and introduced performance benchmarking strategy.
 
-# Director of Digital Stratgy
-- company: United Nations Human Rights Council
-  position: Director of Digital Strategy
-  duration:  Jun, 2010 &mdash; Sept, 2013
-  summary: If your stint was shorter, feel free to be brief and just call out the most meaningful points of your role. Be concise, and be meaninful. The person reading just needs enough to want to talk to you more about your experience.
+- company: Itransition
+  position: Senior Android Developer
+  duration: Apr 2021 &mdash; Sep 2021
+  overview: Delivered R&D and commercial Android applications focused on device control, media flows, and retail kiosk operations.
+  impact:
+    - Reduced ANR rate by 40% through startup optimization and background task restructuring.
+    - Improved stability and responsiveness for POS devices under 8-12h continuous usage.
+  responsibilities:
+    - Implemented Samsung Knox SDK based remote device management for secure centralized control.
+    - Built media applications with playback, in-app purchases, and content synchronization.
+    - Integrated NFC, receipt printers, and cash hardware for retail payment workflows.
+    - Designed offline-first flows with Room and WorkManager, including safe sync and retry mechanisms.
+    - Collaborated with distributed engineering and QA teams in EU and US regions.
 
-
-# Communications Coordinator
-- company: Springfield Women & Children's Center
-  position: Communications Coordinator
-  duration:   Jun, 2008  &mdash; May, 2010
-  summary: Led communication efforts across digital and traditional media channels for marketing and public relations, internal communication strategies, and coordinated support programs for the recipients of the center's services.
+- company: ARBITAS s.r.o.
+  position: Android Developer
+  duration: May 2018 &mdash; Apr 2021
+  overview: Built and supported Android retail and fintech products on vendor POS hardware and custom OEM distributions.
+  impact:
+    - Increased crash-free sessions from 98% to 99.5%.
+    - Implemented daily RRO reporting and incassation workflows.
+  responsibilities:
+    - Developed Android solutions for PAX and SUNMI terminals, including payment and reporting modules.
+    - Integrated RS-232 devices, NFC, printers, passport scanners, bill acceptors, and cash boxes.
+    - Delivered applications via Google Play and custom OEM app stores.
+    - Designed offline-first data flows with Room and WorkManager and retry-based synchronization.

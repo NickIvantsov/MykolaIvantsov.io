@@ -67,6 +67,23 @@
         margin: 0;
       }
     }
+
+    .header-title-tagline {
+      @include sans;
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .08rem;
+      line-height: 1.3;
+      text-align: center;
+      text-transform: uppercase;
+      margin: 0 0 .5rem;
+
+      @include media_larger_than_mobile {
+        clear: left;
+        float: left;
+        margin: .2rem 0 0;
+      }
+    }
   }
 
   .executive-summary {
@@ -205,6 +222,12 @@
       @include sans_bold;
       font-size: 2rem;
       margin: 0 0 .2rem;
+    }
+
+    .title-bar .header-title-tagline {
+      font-size: .58rem;
+      letter-spacing: .04rem;
+      margin: 0;
     }
   }
   .section-header {
