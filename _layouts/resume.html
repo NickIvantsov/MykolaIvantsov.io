@@ -15,7 +15,7 @@
           <a href="#about">About</a>
           {% if site.resume_section_experience %}<a href="#experience">Experience</a>{% endif %}
           {% if site.resume_section_independent_product %}<a href="#independent-product">DuoLang</a>{% endif %}
-          {% if site.resume_section_projects %}<a href="#projects">Projects</a>{% endif %}
+          {% if site.resume_section_projects %}<a href="#projects">Writing</a>{% endif %}
           {% if site.resume_section_skills %}<a href="#skills">Skills</a>{% endif %}
           <a href="#contact">Contact</a>
         </div>
@@ -40,7 +40,7 @@
               {{ site.resume_header_intro }}
             </div>
 
-            <div class="hero-actions no-print">
+            <div class="hero-actions no-print"><a class="hero-button primary" href="{{ site.resume_social_links.resume_linkedin_url }}">Connect on LinkedIn ↗</a><a class="hero-button secondary" href="#projects">Read my writing ↓</a>
               {% if site.resume_contact_email %}
               <a href="mailto:{{ site.resume_contact_email }}" class="hero-button primary" itemprop="email">Contact</a>
               {% endif %}
@@ -70,6 +70,7 @@
 
       {% if site.resume_impact_metrics %}
       <section class="impact-strip content-section no-print fade-in" aria-label="Key impact metrics">
+        <h2 style="font-size:1.1rem;margin:0 0 1rem">Results across different projects</h2>
         <div class="impact-grid">
           {% for metric in site.resume_impact_metrics %}
           <article class="impact-card">
@@ -115,7 +116,7 @@
 
           {% if job.responsibilities %}
           <div class="resume-subsection responsibilities-subsection">
-            <h5 class="resume-subtitle">Responsibilities</h5>
+            <h5 class="resume-subtitle">Selected work</h5>
             <ul class="resume-item-list">
               {% for item in job.responsibilities %}
               <li>{{ item }}</li>
@@ -163,14 +164,14 @@
       {% if site.resume_section_projects %}
       <section id="projects" class="content-section fade-in">
         <header class="section-header">
-          <h2>Projects</h2>
+          <h2>Writing</h2>
         </header>
 
         {% for project in site.data.projects %}
         <article class="resume-item project-card" itemscope itemtype="http://schema.org/CreativeWork">
           <meta itemprop="creator" content="{{ site.resume_name }}" itemtype="http://schema.org/Person" />
           <h3 class="resume-item-title" itemprop="name">{% if project.url %}<a href="{{ project.url }}" itemprop="url">{{ project.project }}</a>{% else %}{{ project.project }}{% endif %}</h3>
-          <h4 class="resume-item-details" itemprop="description">{{ project.role }} &bull; {{ project.duration }}</h4>
+          <h4 class="resume-item-details" itemprop="description">{{ project.role }}</h4>
           <p class="resume-item-copy">{{ project.summary | default: project.description }}</p>
 
           {% if project.highlights %}
@@ -297,7 +298,7 @@
         {% if site.resume_contact_email %}
         <p class="footer-line"><a href="mailto:{{ site.resume_contact_email }}">{{ site.resume_contact_email }}</a></p>
         {% endif %}
-        <p class="footer-line">Last updated in 2026 &bull; Mykola Ivantsov</p>
+        <h2>Building an Android product?</h2><p>Tell me what your team is building and which engineering problem you’re tackling.</p><a class="hero-button primary" href="{{ site.resume_social_links.resume_linkedin_url }}">Connect on LinkedIn ↗</a><p class="print-only">{{ site.resume_social_links.resume_linkedin_url }}</p>
       </footer>
 
     </div>

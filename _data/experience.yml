@@ -1,43 +1,28 @@
-# Jobs
 - company: Intellias
-  position: Lead Android Architect & Senior Developer
+  position: Lead Android Architect / Senior Android Engineer
   duration: Sep 2021 &mdash; Present
-  overview: Led architecture, migration, and platform stabilization initiatives for automotive and POS Android products across distributed teams.
-  impact:
-    - Reduced cold start time by 30% via Baseline Profiles and optimized initialization strategy.
-    - Increased crash-free sessions from 98% to 99.6% and maintained ANR rate below 0.1% in production.
-    - Reduced battery drain by 20% in 8-12h continuous automotive and POS sessions.
-    - Delivered solutions deployed across 10,000+ automotive infotainment systems.
+  overview: I build navigation and multimedia apps for in-car displays. I work with automotive teams on startup speed, offline operation and stability during long drives.
   responsibilities:
-    - Led large-scale migration initiatives (Java to Kotlin, XML to Jetpack Compose), achieving around 90% UI migration to Compose.
-    - Designed and implemented clean multi-module architecture (20+ modules) with a reusable design system and strict dependency boundaries.
-    - Built Automotive AAOS prototypes, stabilized applications on vendor-specific hardware (OEM automotive head units).
-    - Acted as Tech Lead for 11 engineers, driving mentoring, architecture reviews, ADR ownership, and technical roadmap alignment.
-    - Defined architecture standards and coding guidelines across teams and introduced performance benchmarking strategy.
-
-- company: Itransition
-  position: Senior Android Developer
-  duration: Apr 2021 &mdash; Sep 2021
-  overview: Delivered R&D and commercial Android applications focused on device control, media flows, and retail kiosk operations.
-  impact:
-    - Reduced ANR rate by 40% through startup optimization and background task restructuring.
-    - Improved stability and responsiveness for POS devices under 8-12h continuous usage.
+    - Developed, published and maintained a public navigation SDK in a three-person Android team. Defined its API and supported developers integrating it into their apps.
+    - Traced threading and map rendering issues across the host app, the SDK and native code with C++ engineers using JNI.
+    - Built both ends of a screen mirroring system, from the phone app to the head unit. Used WebRTC and MediaCodec for real-time audio and video over USB and wireless connections.
+    - Measured cold starts with Macrobenchmark, deferred initialization and applied Baseline Profiles.
+    - Migrated features to Kotlin and Jetpack Compose, reviewed architecture and code, mentored engineers and conducted technical interviews.
+- company: Itransition Group
+  position: Android Engineer
+  duration: Apr 2021 &mdash; Aug 2021
+  overview: As architect and hands-on developer, I led a small team through the redesign of a self-service ordering kiosk.
   responsibilities:
-    - Implemented Samsung Knox SDK based remote device management for secure centralized control.
-    - Built media applications with playback, in-app purchases, and content synchronization.
-    - Integrated NFC, receipt printers, and cash hardware for retail payment workflows.
-    - Designed offline-first flows with Room and WorkManager, including safe sync and retry mechanisms.
-    - Collaborated with distributed engineering and QA teams in EU and US regions.
-
+    - Built a device management app for enterprise Samsung fleets using Knox administration and policy APIs.
+    - Implemented authentication and fixed defects in a media app.
 - company: ARBITAS s.r.o.
-  position: Android Developer
+  position: Android Engineer
   duration: May 2018 &mdash; Apr 2021
-  overview: Built and supported Android retail and fintech products on vendor POS hardware and custom OEM distributions.
-  impact:
-    - Increased crash-free sessions from 98% to 99.5%.
-    - Implemented daily RRO reporting and incassation workflows.
+  overview: I developed payment software for Android POS terminals and integrated hardware for Linux-based insurance kiosks.
   responsibilities:
-    - Developed Android solutions for PAX and SUNMI terminals, including payment and reporting modules.
-    - Integrated RS-232 devices, NFC, printers, passport scanners, bill acceptors, and cash boxes.
-    - Delivered applications via Google Play and custom OEM app stores.
-    - Designed offline-first data flows with Room and WorkManager and retry-based synchronization.
+    - Connected document scanners, receipt and high-speed printers, bill acceptors and cash boxes from multiple vendors, including devices using RS-232.
+    - Integrated a banking app via IPC and worked on payment screens, authentication and connectivity across Android versions.
+    - Helped design client–server protocols, connected devices via WebSockets and supported offline synchronization on rugged tablets.
+- company: ReWheelDev
+  position: Android Engineer · Part-time
+  duration: Jan 2017 &mdash; Apr 2018

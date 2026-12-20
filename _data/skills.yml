@@ -1,24 +1,14 @@
-# Skills
-- skill: Platform & Architecture
-  description: AOSP & AAOS customization, HAL & vendor integration (Treble/Mainline), modular multi-module architecture design, dependency boundary control, ADR ownership & architecture governance, contract-first APIs & interface segregation
-
-- skill: Android Engineering
-  description: Kotlin, Java, Android SDK/Android Studio, Jetpack Compose, XML Layouts, Coroutines & Flow, MVVM / Clean Architecture, Navigation, Material 3, Room, Retrofit2 / OkHttp, Ktor client, WorkManager, Paging 3, Dagger2 / Hilt, Koin, Firebase Auth, Firebase Cloud Messaging (FCM).
-
-- skill: Embedded & Automotive
-  description: AAOS application model, Car App Library, Car UX Restrictions & driver distraction compliance, Vehicle Properties API, DHU & Automotive Emulator workflows, launcher-level integrations, companion app architecture, mobile-to-vehicle communication patterns, RS-232, USB host/accessory integration, Bluetooth LE (GATT), NFC (ISO 14443), vendor SDK bring-up, embedded stabilization on constrained hardware
-
-- skill: Performance Engineering
-  description: Perfetto & Systrace tracing, Macrobenchmark / Microbenchmark, Android Studio Profiler, Baseline Profiles & ART optimization, startup analysis (cold/warm/hot), App Startup & lazy initialization strategies, ANR root-cause analysis & crash clustering, Threading architecture & main-thread safety, LeakCanary/OOM debugging, battery profiling, long-session stability tuning, R8 / ProGuard optimization, performance budgets & regression monitoring
-
-- skill: SDK & Multimedia
-  description: Modular internal SDK architecture, public API surface design & versioning, Compose UI SDK & design system implementation, OpenGL ES rendering pipeline optimization, SurfaceView / TextureView lifecycle management, Media3 / ExoPlayer integration, adaptive streaming (HLS / DASH), MediaSession management, CameraX analysis pipelines, OpenCV processing, Tesseract OCR integration
-
-- skill: Build & Quality Governance
-  description: GitHub Actions, GitLab CI, Jenkins, Bitbucket Pipelines, multi-module Gradle pipeline optimization, artifact versioning and release branching, signed build automation, Fastlane workflows, Firebase Test Lab orchestration, static analysis (Detekt, Android Lint), code quality gates, PR review governance, dependency vulnerability scanning
-
-- skill: Security & Compliance
-  description: Play Integrity API, Android Keystore & hardware-backed key management, secure token storage and encrypted preferences, certificate pinning, secure network configuration, BiometricPrompt integration, GDPR/PII governance, consent and data retention policy implementation, PCI DSS compliance for payment device flows, permission boundary hardening
-
+- skill: Android development
+  description: Kotlin, Java, Jetpack Compose, Coroutines, Flow, Room, WorkManager, Hilt, Gradle
+- skill: SDK design and architecture
+  description: Public APIs, backward compatibility, modularization, dependency injection, Android NDK, JNI, AIDL
+- skill: Performance and quality
+  description: Macrobenchmark, Baseline Profiles, Perfetto, Firebase Crashlytics, JUnit, Espresso, GitHub Actions
+- skill: Automotive and media
+  description: Android Automotive OS (AAOS), Mapbox, OpenGL ES, WebRTC, MediaCodec, screen mirroring
+- skill: Devices and connectivity
+  description: Android POS, Samsung Knox, Linux, USB, Bluetooth, NFC, RS-232, IPC, WebSockets
+- skill: Backend and integrations
+  description: About two years building Spring services with Kafka, MongoDB and Docker. Additional project work with LangChain4j, AI agents and the DeepL API.
 - skill: Languages
-  description: English - Professional working proficiency, Ukrainian - Native, Russian - Native, Spanish - Basic conversational
+  description: English (professional), Ukrainian and Russian (native), Spanish (basic conversation)
