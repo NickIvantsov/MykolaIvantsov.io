@@ -1,0 +1,16 @@
+- title: A public navigation SDK for Android
+  tools: API design · Platform compatibility · JNI
+  story: "A missing map element could come from the host app, the SDK or the native rendering code. I worked with C++ engineers to trace threading and rendering issues across those boundaries."
+  contribution: "As one of three Android engineers, I helped publish and maintain the SDK, defined public interfaces and supported developers integrating it into their apps."
+- title: Screen mirroring from phone to dashboard
+  tools: WebRTC · MediaCodec · USB · Wi-Fi · Bluetooth
+  story: "I built both Android apps in a screen mirroring system, one on the phone and one on the vehicle’s head unit. That gave me a view of the entire path from capture to playback."
+  contribution: "I integrated WebRTC for real-time audio and video, used MediaCodec for encoding and decoding, and implemented device connectivity on both sides."
+- title: Optimizing Android cold starts
+  tools: Macrobenchmark · Baseline Profiles · Kotlin
+  story: "Which parts of initialization actually need to run before the first screen appears? I measured cold starts with Macrobenchmark and moved work that could wait out of the startup path."
+  contribution: "I also applied Baseline Profiles to optimize frequently executed code."
+- title: Payment terminals and insurance kiosks
+  tools: Android POS · IPC · Linux · RS-232 · WebSockets
+  story: "On Android payment terminals, I integrated a banking app through inter-process communication and worked on authentication and payment flows across multiple Android versions."
+  contribution: "On a separate Linux kiosk project, I wrote Java and Kotlin components connecting document scanners, printers and cash-handling hardware from different vendors to application services."

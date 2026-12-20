@@ -13,6 +13,7 @@
       <nav class="navbar no-print fade-in" aria-label="Primary navigation">
         <div class="navbar-links">
           <a href="#about">About</a>
+          <a href="#cases">Projects</a>
           {% if site.resume_section_experience %}<a href="#experience">Experience</a>{% endif %}
           {% if site.resume_section_independent_product %}<a href="#independent-product">DuoLang</a>{% endif %}
           {% if site.resume_section_projects %}<a href="#projects">Writing</a>{% endif %}
@@ -40,7 +41,7 @@
               {{ site.resume_header_intro }}
             </div>
 
-            <div class="hero-actions no-print"><a class="hero-button primary" href="{{ site.resume_social_links.resume_linkedin_url }}">Connect on LinkedIn ↗</a><a class="hero-button secondary" href="#projects">Read my writing ↓</a>
+            <div class="hero-actions no-print"><a class="hero-button primary" href="{{ site.resume_social_links.resume_linkedin_url }}">Connect on LinkedIn ↗</a><a class="hero-button secondary" href="#cases">Explore projects ↓</a>
               {% if site.resume_contact_email %}
               <a href="mailto:{{ site.resume_contact_email }}" class="hero-button primary" itemprop="email">Contact</a>
               {% endif %}
@@ -85,6 +86,20 @@
         </div>
       </section>
       {% endif %}
+
+      <section id="cases" class="content-section">
+        <header class="section-header"><h2>Selected engineering projects</h2></header>
+        <div class="skills-grid">
+          {% for case_study in site.data.cases %}
+          <article class="resume-item project-card fade-in">
+            <h3 class="resume-item-title">{{ case_study.title }}</h3>
+            <p class="resume-item-details">{{ case_study.tools }}</p>
+            <p class="resume-item-copy">{{ case_study.story }}</p>
+            <p class="resume-item-copy">{{ case_study.contribution }}</p>
+          </article>
+          {% endfor %}
+        </div>
+      </section>
 
       {% if site.resume_section_experience %}
       <section id="experience" class="content-section fade-in">
@@ -192,7 +207,7 @@
       {% if site.resume_section_skills %}
       <section id="skills" class="content-section fade-in">
         <header class="section-header">
-          <h2>Skills</h2>
+          <h2>Areas of expertise &amp; technical skills</h2>
         </header>
 
         <div class="skills-grid">
@@ -298,7 +313,7 @@
         {% if site.resume_contact_email %}
         <p class="footer-line"><a href="mailto:{{ site.resume_contact_email }}">{{ site.resume_contact_email }}</a></p>
         {% endif %}
-        <h2>Building an Android product?</h2><p>Tell me what your team is building and which engineering problem you’re tackling.</p><a class="hero-button primary" href="{{ site.resume_social_links.resume_linkedin_url }}">Connect on LinkedIn ↗</a><p class="print-only">{{ site.resume_social_links.resume_linkedin_url }}</p>
+        <h2>Building an Android product?</h2><p>Working on an SDK, a slow Android app or a device integration? Tell me about the challenge and where your team could use help.</p><a class="hero-button primary" href="{{ site.resume_social_links.resume_linkedin_url }}">Connect on LinkedIn ↗</a><p class="print-only">{{ site.resume_social_links.resume_linkedin_url }}</p>
       </footer>
 
     </div>

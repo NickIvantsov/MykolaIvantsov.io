@@ -3,15 +3,14 @@
   duration: Sep 2021 &mdash; Present
   overview: I build navigation and multimedia apps for in-car displays. I work with automotive teams on startup speed, offline operation and stability during long drives.
   responsibilities:
-    - Developed, published and maintained a public navigation SDK in a three-person Android team. Defined its API and supported developers integrating it into their apps.
-    - Traced threading and map rendering issues across the host app, the SDK and native code with C++ engineers using JNI.
-    - Built both ends of a screen mirroring system, from the phone app to the head unit. Used WebRTC and MediaCodec for real-time audio and video over USB and wireless connections.
-    - Measured cold starts with Macrobenchmark, deferred initialization and applied Baseline Profiles.
-    - Migrated features to Kotlin and Jetpack Compose, reviewed architecture and code, mentored engineers and conducted technical interviews.
+    - Defined public interfaces for a navigation SDK and helped client teams resolve integration issues.
+    - Split Android codebases into modules and migrated features to Kotlin and Jetpack Compose.
+    - Built the transition from guest sessions to registered accounts, including credential linking, account conflicts and data synchronization.
+    - Evaluated technical proposals, reviewed code, mentored new developers and conducted hiring interviews.
 - company: Itransition Group
   position: Android Engineer
   duration: Apr 2021 &mdash; Aug 2021
-  overview: As architect and hands-on developer, I led a small team through the redesign of a self-service ordering kiosk.
+  overview: I led the architectural redesign of a self-service ordering app for kiosks. I made the key technical decisions, guided a small team and implemented the new design alongside them.
   responsibilities:
     - Built a device management app for enterprise Samsung fleets using Knox administration and policy APIs.
     - Implemented authentication and fixed defects in a media app.
@@ -20,9 +19,9 @@
   duration: May 2018 &mdash; Apr 2021
   overview: I developed payment software for Android POS terminals and integrated hardware for Linux-based insurance kiosks.
   responsibilities:
-    - Connected document scanners, receipt and high-speed printers, bill acceptors and cash boxes from multiple vendors, including devices using RS-232.
-    - Integrated a banking app via IPC and worked on payment screens, authentication and connectivity across Android versions.
-    - Helped design client–server protocols, connected devices via WebSockets and supported offline synchronization on rugged tablets.
+    - Worked on payment flows for fiat and cryptocurrency transactions, including communication with a banking app.
+    - Helped design client–server protocols, integrated remote services via WebSockets and supported offline synchronization on rugged Android tablets.
+    - Migrated Java components to Kotlin and improved the architecture of existing applications.
 - company: ReWheelDev
   position: Android Engineer · Part-time
   duration: Jan 2017 &mdash; Apr 2018

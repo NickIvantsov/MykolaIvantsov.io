@@ -1,6 +1,6 @@
 # Site settings
-title: "Mykola Ivantsov | Senior Android Engineer"
-description: "Mykola Ivantsov, Senior Android Engineer with 9+ years building apps and public SDKs for navigation, automotive multimedia and payments."
+title: "Nickolas Ivantsov | Senior Android Engineer"
+description: "Nickolas Ivantsov, Senior Android Engineer with 9+ years building apps and public SDKs for navigation, automotive multimedia and payments."
 url: "https://nickivantsov.github.io"
 baseurl: "/MykolaIvantsov.io"
 
@@ -12,9 +12,9 @@ sass:
 
 # Resume settings
 resume_avatar:                  "true"
-resume_name:                    "Mykola Ivantsov"
+resume_name:                    "Nickolas Ivantsov"
 resume_title:                   "Senior Android Engineer"
-resume_title_tagline:           "Kotlin · Java · Jetpack Compose · SDK Development · Software Architecture"
+resume_title_tagline:           "Kotlin · Java · Jetpack Compose · SDK Development · Software Architecture · Performance Engineering"
 
 # used for the contact button in _layouts/resume.html
 resume_contact_email:           null
@@ -28,14 +28,14 @@ resume_contact_address:         "Remote"
 resume_header_contact_info:     "Odesa, Ukraine · Remote"
 display_header_contact_info:    "true"
 
-resume_header_intro: "<p>For 9+ years I’ve built Android software for phones, cars and payment terminals. I work on the parts users notice when they go wrong — a slow launch, a frozen map or a video stream that falls out of sync.</p><p>I design public SDKs and write the code on both sides of the API, from Jetpack Compose screens to native integrations with C++ teams.</p>"
+resume_header_intro: "<p>For 9+ years I’ve built Android apps and public SDKs for phones, cars and payment terminals. My work ranges from navigation on a dashboard to real-time video streaming between devices.</p><p>I make architecture decisions and stay close to the code. I design APIs, profile startup performance and debug issues across Kotlin, Java and native C++ components.</p>"
 resume_impact_metrics:
-  - value: "30%"
-    label: "Less time to cold start"
-  - value: "40%"
-    label: "Lower ANR rate"
-  - value: "99.6%"
-    label: "Crash-free sessions, up from 98.3%"
+  - value: "−30%"
+    label: "Cold-start time"
+  - value: "−40%"
+    label: "ANR rate"
+  - value: "98.3% → 99.6%"
+    label: "Crash-free sessions"
   - value: "20+"
     label: "Modules in one Android codebase"
 

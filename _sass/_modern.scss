@@ -576,3 +576,12 @@ a {
     transition: none;
   }
 }
+
+#cases .project-card { margin-bottom: 0; min-width: 0; }
+#cases .resume-item-copy + .resume-item-copy { margin-top: .75rem; }
+.impact-value { font-variant-numeric: tabular-nums; }
+.impact-card:nth-child(3) .impact-value { font-size: 1.23rem; }
+@media (max-width: 640px) {
+  .navbar { gap: .35rem; }
+  .content-section, #contact, #about { scroll-margin-top: 7rem; }
+}
